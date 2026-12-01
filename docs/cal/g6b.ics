@@ -226,4 +226,17 @@ DESCRIPTION:Away · Lake Zurich — gym TBD · Game starts 6:30 PM\nTimes
  and gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
+BEGIN:VEVENT
+UID:7c16f6092d902fccb1dd@mundyball.com
+DTSTAMP:20270221T204500Z
+DTSTART:20270221T204500Z
+DTEND:20270221T214500Z
+SUMMARY:Jr. Mustangs Game: 6th Grade Girls Black at Niles West
+STATUS:CONFIRMED
+LOCATION:Niles West High School\, 5701 W Oakton St\, Skokie\, IL 60077
+DESCRIPTION:Away · Niles West High School\, 5701 W Oakton St\, Skokie\, I
+ L 60077 · Game starts 2:45 PM\nTimes and gyms may change: https://www.mu
+ ndyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
 END:VCALENDAR

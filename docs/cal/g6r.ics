@@ -188,4 +188,17 @@ DESCRIPTION:Away · Frederick Middle School · Game starts 6:15 PM\nTimes
  and gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
+BEGIN:VEVENT
+UID:9a6604738001c15a2409@mundyball.com
+DTSTAMP:20270207T181500Z
+DTSTART:20270207T181500Z
+DTEND:20270207T191500Z
+SUMMARY:Jr. Mustangs Game: 6th Grade Girls Red at Niles West
+STATUS:CONFIRMED
+LOCATION:Niles West High School\, 5701 W Oakton St\, Skokie\, IL 60077
+DESCRIPTION:Away · Niles West High School\, 5701 W Oakton St\, Skokie\, I
+ L 60077 · Game starts 12:15 PM\nTimes and gyms may change: https://www.m
+ undyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
 END:VCALENDAR
