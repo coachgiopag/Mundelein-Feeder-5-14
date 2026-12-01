@@ -122,6 +122,7 @@ def build():
         uid = hashlib.sha1(("tourney|%s|%s" % (tn["start"], tn["name"])).encode()).hexdigest()[:20] + "@mundyball.com"
         desc = " · ".join(x for x in (tn.get("games"), tn.get("times") or "Times TBD") if x) + "\n"
         desc += "\n".join(team_name(c) for c in sorted(expand(tn["team"]), key=lambda c: (c[0], c[1], c[2:] != "R")))
+        desc += "".join("\n" + n for n in tn.get("notes") or [])
         desc += "\nTimes may change: https://www.mundyball.com/schedule"
         events.append((expand(tn["team"]), [
             "BEGIN:VEVENT", "UID:" + uid, "DTSTAMP:" + d0.strftime("%Y%m%dT120000Z"),

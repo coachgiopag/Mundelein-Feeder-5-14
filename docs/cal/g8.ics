@@ -128,11 +128,14 @@ UID:7ba520d15bc4bcfc9466@mundyball.com
 DTSTAMP:20270117T120000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Jr. Mustangs Tournament: Lady Cats Tournament (Games TBD)
+SUMMARY:Jr. Mustangs Tournament: Lady Cats Tournament (3 guaranteed games 
+ per team)
 LOCATION:Libertyville High School\, 708 W Park Ave\, Libertyville\, IL 600
  48
-DESCRIPTION:Games TBD · All day\n6th Grade Girls Red\n6th Grade Girls Bla
- ck\n8th Grade Girls\nTimes may change: https://www.mundyball.com/schedule
+DESCRIPTION:3 guaranteed games per team · All day\n6th Grade Girls Red\n6
+ th Grade Girls Black\n8th Grade Girls\nFeeder programs: 6th Grade A & B\,
+  8th Grade Girls\nEntry fee: $250 per team\nTimes may change: https://www
+ .mundyball.com/schedule
 TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT

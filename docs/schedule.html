@@ -599,6 +599,7 @@
         var lines = [];
         if (t.games) lines.push(t.games);
         lines.push(t.location);
+        (t.notes || []).forEach(function (x) { lines.push(x); });
         // One line per team playing (only the selected team's when filtered).
         var teams = expand(t.team).filter(teamOk).map(function (x) {
           return GR[x.n] + ' Grade ' + (x.g === 'B' ? 'Boys' : 'Girls') + (x.c ? ' ' + (x.c === 'R' ? 'Red' : 'Black') : '');
