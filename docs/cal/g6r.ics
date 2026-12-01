@@ -201,4 +201,18 @@ DESCRIPTION:Away · Niles West High School\, 5701 W Oakton St\, Skokie\, I
  undyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
+BEGIN:VEVENT
+UID:b6d074737e392ccf91e2@mundyball.com
+DTSTAMP:20270110T190000Z
+DTSTART:20270110T190000Z
+DTEND:20270110T200000Z
+SUMMARY:Jr. Mustangs Game: 6th Grade Girls Red at Libertyville
+STATUS:CONFIRMED
+LOCATION:Oak Grove School — Main Gym\, 1700 Oplaine Rd\, Libertyville\, 
+ IL 60048
+DESCRIPTION:Away · Oak Grove School — Main Gym\, 1700 Oplaine Rd\, Libe
+ rtyville\, IL 60048 · Game starts 1:00 PM\nTimes and gyms may change: ht
+ tps://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
 END:VCALENDAR
