@@ -603,7 +603,7 @@
         var teams = expand(t.team).filter(teamOk).map(function (x) {
           return GR[x.n] + ' Grade ' + (x.g === 'B' ? 'Boys' : 'Girls') + (x.c ? ' ' + (x.c === 'R' ? 'Red' : 'Black') : '');
         });
-        rows.push({ date: t.start, end: t.end && t.end !== t.start ? t.end : '', time: 'Times TBD', who: t.name, gym: '', kind: 'Game', tag: 'Tournament', lines: lines, teams: teams, perTeam: parseInt(t.games, 10) || 0, past: (t.end || t.start) < today });
+        rows.push({ date: t.start, end: t.end && t.end !== t.start ? t.end : '', time: t.times || 'Times TBD', who: t.name, gym: '', kind: 'Game', tag: 'Tournament', lines: lines, teams: teams, perTeam: parseInt(t.games, 10) || 0, past: (t.end || t.start) < today });
       });
       EVENTS.forEach(function (e) {
         if (!matches(e.team)) return;
