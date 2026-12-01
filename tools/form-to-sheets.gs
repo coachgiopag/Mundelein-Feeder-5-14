@@ -82,7 +82,7 @@ var REQUIRED = {
 // Rows marked Waitlist or Cancelled in the Status column do not count against capacity.
 // Capacity comes from the summary table at the top of the winter tab (column A "AM ..." / "PM ...",
 // column B Capacity), so changing it there is enough. These numbers are only a fallback.
-var WINTER_CAPACITY = { AM: 37, PM: 37 };
+var WINTER_CAPACITY = { AM: 36, PM: 36 };
 
 var MAX_CELL = 2000;
 var MAX_FIELDS = 60;
