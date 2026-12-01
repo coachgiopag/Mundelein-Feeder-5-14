@@ -639,34 +639,6 @@ DESCRIPTION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelei
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:00c751004d72c05e2ab0@mundyball.com
-DTSTAMP:20270103T203000Z
-DTSTART:20270103T203000Z
-DTEND:20270103T213000Z
-SUMMARY:Jr. Mustangs Game: 6th Grade Girls Red vs Carmel (Tentative)
-STATUS:TENTATIVE
-LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
-  IL 60060
-DESCRIPTION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelei
- n\, IL 60060 · Game starts 2:30 PM\nTimes and gyms may change: https://w
- ww.mundyball.com/schedule
-URL:https://www.mundyball.com/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:e225e584c7c988cb2231@mundyball.com
-DTSTAMP:20270103T203000Z
-DTSTART:20270103T203000Z
-DTEND:20270103T213000Z
-SUMMARY:Jr. Mustangs Game: 6th Grade Girls Black vs Carmel (Tentative)
-STATUS:TENTATIVE
-LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
-  IL 60060
-DESCRIPTION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelei
- n\, IL 60060 · Game starts 2:30 PM\nTimes and gyms may change: https://w
- ww.mundyball.com/schedule
-URL:https://www.mundyball.com/schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:119fdf8d28add460063d@mundyball.com
 DTSTAMP:20270109T180000Z
 DTSTART:20270109T180000Z
