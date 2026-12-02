@@ -58,15 +58,16 @@ DESCRIPTION:North Gym · 6th Grade Girls · Red & Black\nTimes and gyms ma
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:9851af204d7f0bb8919d@mundyball.com
-DTSTAMP:20261208T010000Z
-DTSTART:20261208T010000Z
-DTEND:20261208T021500Z
-SUMMARY:Jr. Mustangs Practice: 6th Grade Boys & Girls · Red & Black
+UID:e784f244be9b784f0694@mundyball.com
+DTSTAMP:20261207T234500Z
+DTSTART:20261207T234500Z
+DTEND:20261208T010000Z
+SUMMARY:Jr. Mustangs Practice: 4th Grade Boys & 6th Grade Girls · Red & B
+ lack
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
-DESCRIPTION:Main Gym · 6th Grade Boys & Girls · Red & Black\nTimes and g
- yms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Main Gym · 4th Grade Boys & 6th Grade Girls · Red & Black\nT
+ imes and gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
