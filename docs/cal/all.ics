@@ -1512,4 +1512,16 @@ DESCRIPTION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundele
  www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
+BEGIN:VEVENT
+UID:51a7139bec7d5044872c@mundyball.com
+DTSTAMP:20261205T184500Z
+DTSTART:20261205T184500Z
+DTEND:20261205T194500Z
+SUMMARY:Jr. Mustangs Game: 8th Grade Girls at Wauconda
+STATUS:CONFIRMED
+LOCATION:Wauconda — Main Gym (school TBD)
+DESCRIPTION:Away · Wauconda — Main Gym (school TBD) · Game starts 12:4
+ 5 PM\nTimes and gyms may change: https://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
 END:VCALENDAR
