@@ -1251,18 +1251,6 @@ DESCRIPTION:Away · Round Lake — gym TBD · Game starts 7:15 PM\nTimes a
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:c22f80b5d957357bda7a@mundyball.com
-DTSTAMP:20270207T200000Z
-DTSTART:20270207T200000Z
-DTEND:20270207T210000Z
-SUMMARY:Jr. Mustangs Game: 8th Grade Girls at Wauconda
-STATUS:CONFIRMED
-LOCATION:Wauconda — gym TBD
-DESCRIPTION:Away · Wauconda — gym TBD · Game starts 2:00 PM\nTimes and
-  gyms may change: https://www.mundyball.com/schedule
-URL:https://www.mundyball.com/schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:78f868a6b870e5a2f96a@mundyball.com
 DTSTAMP:20270211T020000Z
 DTSTART:20270211T020000Z
