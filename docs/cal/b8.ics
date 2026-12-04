@@ -153,6 +153,23 @@ TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:90ee98f53d7ae061b8e0@mundyball.com
+DTSTAMP:20270117T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Jr. Mustangs Tournament: District 117 MLK Day of Hoops (3 guarante
+ ed games per team)
+LOCATION:Site TBD: Antioch Community High School\, Lakes Community High Sc
+ hool (1600 Eagle Way\, Lake Villa) or the McKay Center
+DESCRIPTION:3 guaranteed games per team · Times TBD\n6th Grade Boys Red\n
+ 6th Grade Boys Black\n8th Grade Boys\n8th Grade Girls\nHosted by Antioch 
+ and Lakes Community High School basketball programs\nSome teams may play 
+ a 4th game\nEntry fee: $225 per team\nTimes may change: https://www.mundy
+ ball.com/schedule
+TRANSP:TRANSPARENT
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:fbe2b1a9383a2844fe04@mundyball.com
 DTSTAMP:20261206T220000Z
 DTSTART:20261206T220000Z
