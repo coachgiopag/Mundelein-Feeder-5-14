@@ -202,6 +202,18 @@ TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:66239603afed09291b1c@mundyball.com
+DTSTAMP:20261213T003000Z
+DTSTART:20261213T003000Z
+DTEND:20261213T013000Z
+SUMMARY:Jr. Mustangs Game: 6th Grade Girls Red at Lake Zurich Bronze
+STATUS:CONFIRMED
+LOCATION:Lake Zurich — gym TBD
+DESCRIPTION:Away · Lake Zurich — gym TBD · Game starts 6:30 PM\nTimes 
+ and gyms may change: https://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:e2cab2383647c54ac7b4@mundyball.com
 DTSTAMP:20261206T220000Z
 DTSTART:20261206T220000Z
