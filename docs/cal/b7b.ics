@@ -149,7 +149,19 @@ DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 8th Grade Boy
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:2fcbf58852ace6d9adf3@mundyball.com
+UID:2e6d9bf5bd5f90b25b55@mundyball.com
+DTSTAMP:20270105T014500Z
+DTSTART:20270105T014500Z
+DTEND:20270105T030000Z
+SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black
+LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
+ , IL 60060
+DESCRIPTION:North Gym · 7th Grade Boys · Red & Black\nTimes and gyms may
+  change: https://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:f331821fa1f6e2d72ff5@mundyball.com
 DTSTAMP:20270109T223000Z
 DTSTART:20270109T223000Z
 DTEND:20270110T000000Z
