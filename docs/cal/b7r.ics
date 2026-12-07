@@ -306,4 +306,16 @@ DESCRIPTION:Away · Grant\, Fox Lake — gym TBD · Game starts 1:30 PM\nT
  imes and gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
+BEGIN:VEVENT
+UID:01567b6ac871623a7994@mundyball.com
+DTSTAMP:20270109T160000Z
+DTSTART:20270109T160000Z
+DTEND:20270109T203000Z
+SUMMARY:Jr. Mustangs: Picture Day · All Levels
+LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
+  IL 60060
+DESCRIPTION:Times and places may change: https://www.mundyball.com/schedul
+ e
+URL:https://www.mundyball.com/schedule
+END:VEVENT
 END:VCALENDAR
