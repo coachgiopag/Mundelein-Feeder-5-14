@@ -1,7 +1,7 @@
 {
   "_help": "Team schedule for mundyball.com/schedule. After editing, run: python3 seo.py (rebuilds the calendar feeds in docs/cal/). slots: [time, who, teams, kind, gym]; gym is optional and overrides the session gym for that slot. Team codes: B/G (boys/girls) + grade 4-8 + R/B (Red/Black), e.g. G6R. 8th grade has no Red/Black: B8 = 8th grade boys, G8 = 8th grade girls. 'B6' = both 6th grade boys teams, '6' = every 6th grade team, '*' = all teams. kind defaults to Practice (use Game for games). A session with no slots shows 'Team times coming soon'. games: one line per game (date, start time, team code, team name, opponent, gym). Games show 1 hour long in calendars. events: anything that isn't a game or practice (team photos, parent meeting, ...): {date, time, team, title, gym, tag}; tag is the short label shown (default Event). Add \"status\": \"Tentative\" to a game to show a yellow Tentative tag (calendars mark it tentative too). tournaments: away tournaments {name, start, end, team, games, times, location}; each team is listed on its own line; they show under Games and are all-day events in calendars. A slot with empty teams (\"\") is a practice period not assigned yet: it shows \"Team times coming soon\" to everyone and stays out of calendars. When both gyms are booked, list each period once per gym (Main Gym, North Gym); open periods show a yellow Tentative tag. Away game: set \"gym\": \"Away\" and add \"location\" (address); it shows \"at <opponent>\" with an Away tag. Tournaments can also have \"notes\": a list of extra lines (entry fee, divisions). STANDARD MAIN GYM NIGHT (from Dec 3, 2026): whenever the Main Gym has three back-to-back practice slots (5:45–7:00, 7:00–8:15, 8:15–9:30 PM), use: 5:45 = 4th Grade Boys & 6th Grade Girls · Red & Black (B4 G6); 7:00 = 5th & 6th Grade Boys · Red & Black (B5 B6); 8:15 = 7th Grade Boys · Red & Black, plus 8th Grade Boys & Girls (B7 8). MAIN GYM SHARING RULES: the Main Gym holds two groups at once (8th Grade Boys & Girls count as one group), but never 4th Boys with 5th Boys, and never 8th grade with 6th Boys. NO PRACTICE ON GAME DAYS: a team never practices on a day it has a game or tournament.",
   "updated": "2026-12-07",
-  "_hash": "319d12cfe4ae",
+  "_hash": "6e149a28ae00",
   "location": "Mundelein High School, 1350 W Hawley St, Mundelein, IL 60060",
   "sessions": [
     { "date": "2026-11-17", "time": "6:00–9:30 PM", "gym": "North Gym", "slots": [
@@ -82,7 +82,7 @@
       ["4:30–6:00 PM", "5th Grade Boys · Red & Black", "B5", "Practice", "North Gym"] ] }
   ],
   "games": [
-    {"date": "2026-12-12", "time": "6:30 PM", "team": "G6R", "who": "6th Grade Girls Red", "opponent": "Lake Zurich Bronze", "gym": "Away", "location": "Lake Zurich — gym TBD"},
+    {"date": "2026-12-12", "time": "6:30 PM", "team": "G6R", "who": "6th Grade Girls Red", "opponent": "Lake Zurich Bronze", "gym": "Away", "location": "Lake Zurich High School, 300 Church St, Lake Zurich, IL 60047"},
     {"date": "2026-12-06", "time": "4:00 PM", "team": "G6R", "who": "6th Grade Girls Red", "opponent": "Grayslake Central", "gym": "North Gym"},
     {"date": "2026-12-06", "time": "4:00 PM", "team": "B8", "who": "8th Grade Boys", "opponent": "Grayslake Central", "gym": "Main Gym"},
     {"date": "2026-12-06", "time": "5:00 PM", "team": "G6B", "who": "6th Grade Girls Black", "opponent": "Grayslake North", "gym": "North Gym"},
