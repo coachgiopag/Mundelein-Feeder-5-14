@@ -746,6 +746,21 @@ TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:b26a09be4bd24f4db70e@mundyball.com
+DTSTAMP:20270117T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Jr. Mustangs Tournament: LZ Hoops Day (2 games per team)
+LOCATION:Lake Zurich High School\, Lake Zurich\, IL
+DESCRIPTION:2 games per team · Times TBD\n4th Grade Boys Red\n4th Grade B
+ oys Black\n5th Grade Boys Red\n5th Grade Boys Black\nHosted by Lake Zuric
+ h Feeder Basketball (LZFBA)\nGames likely back to back\; younger grades p
+ lay earlier in the day\nTimes may change: https://www.mundyball.com/sched
+ ule
+TRANSP:TRANSPARENT
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:90ee98f53d7ae061b8e0@mundyball.com
 DTSTAMP:20270117T120000Z
 DTSTART;VALUE=DATE:20270117
