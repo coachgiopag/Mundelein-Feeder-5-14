@@ -403,11 +403,13 @@
   .hc-stat .lbl { font-family: var(--font-display); font-weight: 600; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mustang-dark-gray); margin-top: 6px; }
   .hc-corner-m {
     position: absolute; right: -16px; top: -16px;
-    width: 96px; opacity: 0.9;
+    width: 76px; opacity: 0.95;
     transform: rotate(-6deg);
     pointer-events: none;
     filter: drop-shadow(0 8px 20px rgba(0,0,0,0.5));
   }
+
+  @media (max-width: 600px) { .hc-corner-m { width: 60px; right: -8px; top: -14px; } }
 
   /* Hero scroll indicator */
   .scroll-cue {
@@ -988,7 +990,7 @@
       </div>
 
       <aside class="hero-card" aria-label="Tryouts at a glance" style="width: 440px; margin-left: -40px;">
-        <img class="hc-corner-m" src="/assets/logo-m-primary.png" alt="">
+        <img class="hc-corner-m" src="/assets/logo-head.png" alt="">
         <div class="hc-eyebrow">TRYOUTS COMING SOON</div>
         <h3>2026 Winter Travel Season</h3>
         <div class="hc-meta">Nov 16 – Feb 28 · MHS Main Gym</div>
