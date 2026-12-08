@@ -25,7 +25,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
 SITE = "https://www.mundyball.com"
 NAME = "Mundelein Jr. Mustangs Feeder Basketball"
 OG_IMAGE = SITE + "/assets/og-image.png"
-LOGO = SITE + "/assets/logo-m-primary.png"
+LOGO = SITE + "/assets/logo-feeder.png"
 EMAIL = "jrmustangsfeeder@gmail.com"
 PHONE = "+1-224-425-9490"
 SAME_AS = [
@@ -216,7 +216,7 @@ def block(fname, meta, src):
         '<meta property="og:image" content="%s">' % OG_IMAGE,
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
-        '<meta property="og:image:alt" content="Mundelein Jr. Mustangs M logo">',
+        '<meta property="og:image:alt" content="Mundelein Jr. Mustangs Feeder Basketball logo">',
         '<meta name="twitter:card" content="summary_large_image">',
         '<meta name="twitter:site" content="@mundyball">',
         '<meta name="twitter:title" content="%s">' % e(meta["title"]),
