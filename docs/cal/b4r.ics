@@ -218,58 +218,62 @@ URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:46b2a055fc627e3ad332@mundyball.com
-DTSTAMP:20270131T203000Z
-DTSTART:20270131T203000Z
+DTSTAMP:20270131T200000Z
+DTSTART:20270131T200000Z
 DTEND:20270131T213000Z
-SUMMARY:Jr. Mustangs Game: 4th Grade Boys Red vs Grant
+SUMMARY:Jr. Mustangs Game: 4th Grade Boys Red vs Grant · tip-off 2:30 PM
 STATUS:CONFIRMED
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
  , IL 60060
 DESCRIPTION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundele
- in\, IL 60060 · Game starts 2:30 PM\nPlease arrive 30 minutes early to w
- arm up and get ready for your game.\nTimes and gyms may change: https://w
- ww.mundyball.com/schedule
+ in\, IL 60060 · Arrive by 2:00 PM · Tip-off 2:30 PM\nPlease arrive 30 m
+ inutes early to warm up and get ready for your game.\nTimes and gyms may 
+ change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:b5a16f50f33943be1f5d@mundyball.com
-DTSTAMP:20270215T233000Z
-DTSTART:20270215T233000Z
+DTSTAMP:20270215T230000Z
+DTSTART:20270215T230000Z
 DTEND:20270216T003000Z
-SUMMARY:Jr. Mustangs Game: 4th Grade Boys Red vs Grayslake North
+SUMMARY:Jr. Mustangs Game: 4th Grade Boys Red vs Grayslake North · tip-of
+ f 5:30 PM
 STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelei
- n\, IL 60060 · Game starts 5:30 PM\nPlease arrive 30 minutes early to wa
- rm up and get ready for your game.\nTimes and gyms may change: https://ww
- w.mundyball.com/schedule
+ n\, IL 60060 · Arrive by 5:00 PM · Tip-off 5:30 PM\nPlease arrive 30 mi
+ nutes early to warm up and get ready for your game.\nTimes and gyms may c
+ hange: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:211d616ec89b8b809d7a@mundyball.com
-DTSTAMP:20270129T001500Z
-DTSTART:20270129T001500Z
+DTSTAMP:20270128T234500Z
+DTSTART:20270128T234500Z
 DTEND:20270129T011500Z
-SUMMARY:Jr. Mustangs Game: 4th Grade Boys Red at Grayslake North
+SUMMARY:Jr. Mustangs Game: 4th Grade Boys Red at Grayslake North · tip-of
+ f 6:15 PM
 STATUS:CONFIRMED
 LOCATION:Grayslake Middle School — Small Gym
-DESCRIPTION:Away · Grayslake Middle School — Small Gym · Game starts 6
- :15 PM\nPlease arrive 30 minutes early to warm up and get ready for your 
- game.\nTimes and gyms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Away · Grayslake Middle School — Small Gym · Arrive by 5:4
+ 5 PM · Tip-off 6:15 PM\nPlease arrive 30 minutes early to warm up and ge
+ t ready for your game.\nTimes and gyms may change: https://www.mundyball.
+ com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:64a3b0e773bec15f6766@mundyball.com
-DTSTAMP:20261213T150000Z
-DTSTART:20261213T150000Z
+DTSTAMP:20261213T143000Z
+DTSTART:20261213T143000Z
 DTEND:20261213T160000Z
-SUMMARY:Jr. Mustangs Game: 4th Grade Boys Red at Grant
+SUMMARY:Jr. Mustangs Game: 4th Grade Boys Red at Grant · tip-off 9:00 AM
 STATUS:CONFIRMED
 LOCATION:Grant\, Fox Lake — gym TBD
-DESCRIPTION:Away · Grant\, Fox Lake — gym TBD · Game starts 9:00 AM\nP
- lease arrive 30 minutes early to warm up and get ready for your game.\nTi
- mes and gyms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Away · Grant\, Fox Lake — gym TBD · Arrive by 8:30 AM · T
+ ip-off 9:00 AM\nPlease arrive 30 minutes early to warm up and get ready f
+ or your game.\nTimes and gyms may change: https://www.mundyball.com/sched
+ ule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT

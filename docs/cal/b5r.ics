@@ -212,43 +212,47 @@ URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:d6fb796f2a150fbb3908@mundyball.com
-DTSTAMP:20270216T003000Z
-DTSTART:20270216T003000Z
+DTSTAMP:20270216T000000Z
+DTSTART:20270216T000000Z
 DTEND:20270216T013000Z
-SUMMARY:Jr. Mustangs Game: 5th Grade Boys Red vs Grayslake Central
+SUMMARY:Jr. Mustangs Game: 5th Grade Boys Red vs Grayslake Central · tip-
+ off 6:30 PM
 STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelei
- n\, IL 60060 · Game starts 6:30 PM\nPlease arrive 30 minutes early to wa
- rm up and get ready for your game.\nTimes and gyms may change: https://ww
- w.mundyball.com/schedule
+ n\, IL 60060 · Arrive by 6:00 PM · Tip-off 6:30 PM\nPlease arrive 30 mi
+ nutes early to warm up and get ready for your game.\nTimes and gyms may c
+ hange: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:f5aefa6bd0ae6f738e48@mundyball.com
-DTSTAMP:20270108T001500Z
-DTSTART:20270108T001500Z
+DTSTAMP:20270107T234500Z
+DTSTART:20270107T234500Z
 DTEND:20270108T011500Z
-SUMMARY:Jr. Mustangs Game: 5th Grade Boys Red at Grayslake North
+SUMMARY:Jr. Mustangs Game: 5th Grade Boys Red at Grayslake North · tip-of
+ f 6:15 PM
 STATUS:CONFIRMED
 LOCATION:Grayslake Middle School — Small Gym
-DESCRIPTION:Away · Grayslake Middle School — Small Gym · Game starts 6
- :15 PM\nPlease arrive 30 minutes early to warm up and get ready for your 
- game.\nTimes and gyms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Away · Grayslake Middle School — Small Gym · Arrive by 5:4
+ 5 PM · Tip-off 6:15 PM\nPlease arrive 30 minutes early to warm up and ge
+ t ready for your game.\nTimes and gyms may change: https://www.mundyball.
+ com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:52d03a19dc03efe8cac2@mundyball.com
-DTSTAMP:20270205T000000Z
-DTSTART:20270205T000000Z
+DTSTAMP:20270204T233000Z
+DTSTART:20270204T233000Z
 DTEND:20270205T010000Z
-SUMMARY:Jr. Mustangs Game: 5th Grade Boys Red at Libertyville
+SUMMARY:Jr. Mustangs Game: 5th Grade Boys Red at Libertyville · tip-off 6
+ :00 PM
 STATUS:CONFIRMED
 LOCATION:Waukegan Fieldhouse
-DESCRIPTION:Away · Waukegan Fieldhouse · Game starts 6:00 PM\nPlease arr
- ive 30 minutes early to warm up and get ready for your game.\nTimes and g
- yms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Away · Waukegan Fieldhouse · Arrive by 5:30 PM · Tip-off 6:
+ 00 PM\nPlease arrive 30 minutes early to warm up and get ready for your g
+ ame.\nTimes and gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
