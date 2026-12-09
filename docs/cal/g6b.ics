@@ -181,8 +181,9 @@ SUMMARY:Jr. Mustangs Tournament: Spartan Sports Feeder Basketball Tourname
 LOCATION:Ackerman Sports & Fitness Center\, 800 St Charles Rd\, Glen Ellyn
  \, IL
 DESCRIPTION:2 games per team · Times TBD\n6th Grade Girls Red\n6th Grade 
- Girls Black\n8th Grade Girls\nTimes may change: https://www.mundyball.com
- /schedule
+ Girls Black\n8th Grade Girls\nPlease arrive 30 minutes early to warm up a
+ nd get ready for your first game.\nTimes may change: https://www.mundybal
+ l.com/schedule
 TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
@@ -196,8 +197,9 @@ SUMMARY:Jr. Mustangs Tournament: Lady Cats Tournament (3 guaranteed games
 LOCATION:Libertyville High School\, 708 W Park Ave\, Libertyville\, IL 600
  48
 DESCRIPTION:3 guaranteed games per team · All day\n6th Grade Girls Red\n6
- th Grade Girls Black\nTimes may change: https://www.mundyball.com/schedul
- e
+ th Grade Girls Black\nPlease arrive 30 minutes early to warm up and get r
+ eady for your first game.\nTimes may change: https://www.mundyball.com/sc
+ hedule
 TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
@@ -211,8 +213,9 @@ STATUS:CONFIRMED
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
  , IL 60060
 DESCRIPTION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundele
- in\, IL 60060 · Game starts 5:00 PM\nTimes and gyms may change: https://
- www.mundyball.com/schedule
+ in\, IL 60060 · Game starts 5:00 PM\nPlease arrive 30 minutes early to w
+ arm up and get ready for your game.\nTimes and gyms may change: https://w
+ ww.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -226,8 +229,9 @@ STATUS:TENTATIVE
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelei
- n\, IL 60060 · Game starts 11:00 AM\nTimes and gyms may change: https://
- www.mundyball.com/schedule
+ n\, IL 60060 · Game starts 11:00 AM\nPlease arrive 30 minutes early to w
+ arm up and get ready for your game.\nTimes and gyms may change: https://w
+ ww.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -240,8 +244,9 @@ STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelei
- n\, IL 60060 · Game starts 1:30 PM\nTimes and gyms may change: https://w
- ww.mundyball.com/schedule
+ n\, IL 60060 · Game starts 1:30 PM\nPlease arrive 30 minutes early to wa
+ rm up and get ready for your game.\nTimes and gyms may change: https://ww
+ w.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -252,8 +257,9 @@ DTEND:20261219T021500Z
 SUMMARY:Jr. Mustangs Game: 6th Grade Girls Black at Round Lake
 STATUS:CONFIRMED
 LOCATION:Round Lake — gym TBD
-DESCRIPTION:Away · Round Lake — gym TBD · Game starts 7:15 PM\nTimes a
- nd gyms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Away · Round Lake — gym TBD · Game starts 7:15 PM\nPlease 
+ arrive 30 minutes early to warm up and get ready for your game.\nTimes an
+ d gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -264,8 +270,9 @@ DTEND:20270129T023000Z
 SUMMARY:Jr. Mustangs Game: 6th Grade Girls Black at Grayslake North
 STATUS:CONFIRMED
 LOCATION:Frederick Middle School
-DESCRIPTION:Away · Frederick Middle School · Game starts 7:30 PM\nTimes 
- and gyms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Away · Frederick Middle School · Game starts 7:30 PM\nPlease
+  arrive 30 minutes early to warm up and get ready for your game.\nTimes a
+ nd gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -276,8 +283,9 @@ DTEND:20270213T013000Z
 SUMMARY:Jr. Mustangs Game: 6th Grade Girls Black at Lake Zurich
 STATUS:CONFIRMED
 LOCATION:Lake Zurich — gym TBD
-DESCRIPTION:Away · Lake Zurich — gym TBD · Game starts 6:30 PM\nTimes 
- and gyms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Away · Lake Zurich — gym TBD · Game starts 6:30 PM\nPlease
+  arrive 30 minutes early to warm up and get ready for your game.\nTimes a
+ nd gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -288,8 +296,9 @@ DTEND:20270213T190000Z
 SUMMARY:Jr. Mustangs Game: 6th Grade Girls Black at Libertyville
 STATUS:CONFIRMED
 LOCATION:Libertyville — gym TBD
-DESCRIPTION:Away · Libertyville — gym TBD · Game starts 12:00 PM\nTime
- s and gyms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Away · Libertyville — gym TBD · Game starts 12:00 PM\nPlea
+ se arrive 30 minutes early to warm up and get ready for your game.\nTimes
+  and gyms may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
@@ -301,8 +310,9 @@ SUMMARY:Jr. Mustangs Game: 6th Grade Girls Black at Niles West
 STATUS:CONFIRMED
 LOCATION:Niles West High School\, 5701 W Oakton St\, Skokie\, IL 60077
 DESCRIPTION:Away · Niles West High School\, 5701 W Oakton St\, Skokie\, I
- L 60077 · Game starts 2:45 PM\nTimes and gyms may change: https://www.mu
- ndyball.com/schedule
+ L 60077 · Game starts 2:45 PM\nPlease arrive 30 minutes early to warm up
+  and get ready for your game.\nTimes and gyms may change: https://www.mun
+ dyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT

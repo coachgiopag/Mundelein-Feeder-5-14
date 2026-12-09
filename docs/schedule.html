@@ -520,7 +520,7 @@
   </style>
   <script>
   (function () {
-    var SESSIONS = [], GAMES = [], EVENTS = [], TOURNEYS = [];
+    var SESSIONS = [], GAMES = [], EVENTS = [], TOURNEYS = []; var GAMENOTE = '';
 
     var MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
     var DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -585,7 +585,7 @@
       GAMES.forEach(function (g) {
         if (!matches(g.team)) return;
         var away = !g.gym || /^away$/i.test(g.gym);
-        rows.push({ date: g.date, time: g.time, who: g.who + (away ? ' at ' : ' vs ') + g.opponent, gym: away ? '' : g.gym, kind: 'Game', status: g.status || '', lines: away && g.location ? [g.location] : null, past: g.date < today });
+        rows.push({ date: g.date, time: g.time, who: g.who + (away ? ' at ' : ' vs ') + g.opponent, gym: away ? '' : g.gym, kind: 'Game', status: g.status || '', lines: (away && g.location ? [g.location] : []).concat(GAMENOTE ? [GAMENOTE] : []), past: g.date < today });
       });
       function mins(t) {
         var m = /(\d{1,2}):(\d{2})\s*(AM|PM)?/i.exec(t), ap = /(AM|PM)/i.exec(t);
@@ -600,6 +600,7 @@
         if (t.games) lines.push(t.games);
         lines.push(t.location);
         (t.notes || []).forEach(function (x) { lines.push(x); });
+        if (GAMENOTE) lines.push(GAMENOTE.replace('for your game', 'for your first game'));
         // One line per team playing (only the selected team's when filtered).
         var teams = expand(t.team).filter(teamOk).map(function (x) {
           return GR[x.n] + ' Grade ' + (x.g === 'B' ? 'Boys' : 'Girls') + (x.c ? ' ' + (x.c === 'R' ? 'Red' : 'Black') : '');
@@ -751,7 +752,7 @@
     render();
     fetch('/assets/schedule.json', { cache: 'no-cache' })
       .then(function (r) { return r.json(); })
-      .then(function (d) { SESSIONS = d.sessions || []; GAMES = d.games || []; EVENTS = d.events || []; TOURNEYS = d.tournaments || [];
+      .then(function (d) { SESSIONS = d.sessions || []; GAMENOTE = d.gameNote || ''; GAMES = d.games || []; EVENTS = d.events || []; TOURNEYS = d.tournaments || [];
         if (d.updated) { var u = d.updated.split('-'), ud = new Date(+u[0], +u[1] - 1, +u[2]);
           document.getElementById('sched-updated').textContent = ud.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }); } loaded = true; render(); })
       .catch(function () { list.innerHTML = '<p class="sched-empty">The schedule didn\'t load. Refresh the page, or email jrmustangsfeeder@gmail.com.</p>'; });

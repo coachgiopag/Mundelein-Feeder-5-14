@@ -123,6 +123,8 @@ def build():
         desc = " · ".join(x for x in (tn.get("games"), tn.get("times") or "Times TBD") if x) + "\n"
         desc += "\n".join(team_name(c) for c in sorted(expand(tn["team"]), key=lambda c: (c[0], c[1], c[2:] != "R")))
         desc += "".join("\n" + n for n in tn.get("notes") or [])
+        if data.get("gameNote"):
+            desc += "\n" + data["gameNote"].replace("for your game", "for your first game")
         desc += "\nTimes may change: https://www.mundyball.com/schedule"
         events.append((expand(tn["team"]), [
             "BEGIN:VEVENT", "UID:" + uid, "DTSTAMP:" + d0.strftime("%Y%m%dT120000Z"),
@@ -146,7 +148,7 @@ def build():
             "SUMMARY:" + esc("Jr. Mustangs Game: " + title + (" (%s)" % g["status"] if g.get("status") else "")),
             "STATUS:" + ("TENTATIVE" if g.get("status", "").lower() == "tentative" else "CONFIRMED"),
             "LOCATION:" + esc(where),
-            "DESCRIPTION:" + esc("%s%s · Game starts %s\nTimes and gyms may change: https://www.mundyball.com/schedule" % ("Away · " if away else "", where, g["time"])),
+            "DESCRIPTION:" + esc("%s%s · Game starts %s\n%sTimes and gyms may change: https://www.mundyball.com/schedule" % ("Away · " if away else "", where, g["time"], (data.get("gameNote") + "\n") if data.get("gameNote") else "")),
             "URL:https://www.mundyball.com/schedule", "END:VEVENT"]))
 
     for e in data.get("events") or []:  # "6:00 PM" (shown as 1 hour) or "6:00–7:00 PM"
