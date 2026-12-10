@@ -705,18 +705,18 @@ TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:7ba520d15bc4bcfc9466@mundyball.com
+UID:2f10a192df3d4de1d1c4@mundyball.com
 DTSTAMP:20270117T120000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Jr. Mustangs Tournament: Lady Cats Tournament (3 guaranteed games 
- per team)
+SUMMARY:Jr. Mustangs Tournament: Libertyville Lady Cats Showdown (3 guaran
+ teed games per team)
 LOCATION:Libertyville High School\, 708 W Park Ave\, Libertyville\, IL 600
  48
-DESCRIPTION:3 guaranteed games per team · All day\n6th Grade Girls Red\n6
- th Grade Girls Black\nPlease arrive 30 minutes early to warm up and get r
- eady for your first game.\nTimes may change: https://www.mundyball.com/sc
- hedule
+DESCRIPTION:3 guaranteed games per team · Times TBD\n6th Grade Girls Red\
+ n6th Grade Girls Black\nTwo 20-minute halves\nConcessions available all d
+ ay\nPlease arrive 30 minutes early to warm up and get ready for your firs
+ t game.\nTimes may change: https://www.mundyball.com/schedule
 TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
