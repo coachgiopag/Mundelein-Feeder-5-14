@@ -172,6 +172,22 @@ DESCRIPTION:North Gym · 8th Grade Boys & Girls\nTimes and gyms may change
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:acbbf41bb9fb38c01a7b@mundyball.com
+DTSTAMP:20270130T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Jr. Mustangs Tournament: Round Lake Junior Panthers Girls Shootout
+  (3 guaranteed games per team)
+LOCATION:Round Lake High School\, Round Lake\, IL
+DESCRIPTION:3 guaranteed games per team · Times TBD\n6th Grade Girls Blac
+ k\n8th Grade Girls\nRound robin: 4 teams per division\, including one Rou
+ nd Lake team\nMedals for division winners\nPlease arrive 30 minutes early
+  to warm up and get ready for your first game.\nTimes may change: https:/
+ /www.mundyball.com/schedule
+TRANSP:TRANSPARENT
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:90ee98f53d7ae061b8e0@mundyball.com
 DTSTAMP:20270117T120000Z
 DTSTART;VALUE=DATE:20270117
