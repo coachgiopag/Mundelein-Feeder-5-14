@@ -585,7 +585,7 @@
       GAMES.forEach(function (g) {
         if (!matches(g.team)) return;
         var away = !g.gym || /^away$/i.test(g.gym);
-        rows.push({ date: g.date, time: g.time, who: g.who + (away ? ' at ' : ' vs ') + g.opponent, gym: away ? '' : g.gym, kind: 'Game', status: g.status || '', lines: (away && g.location ? [g.location] : []).concat(GAMENOTE ? [GAMENOTE] : []), past: g.date < today });
+        rows.push({ date: g.date, time: g.time, who: g.who + (away && !g.neutral ? ' at ' : ' vs ') + g.opponent, gym: away ? '' : g.gym, kind: 'Game', status: g.status || '', lines: (away && g.location ? [g.location] : []).concat(GAMENOTE ? [GAMENOTE] : []), past: g.date < today });
       });
       function mins(t) {
         var m = /(\d{1,2}):(\d{2})\s*(AM|PM)?/i.exec(t), ap = /(AM|PM)/i.exec(t);

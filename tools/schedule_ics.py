@@ -143,7 +143,7 @@ def build():
         end = tip + datetime.timedelta(hours=1)
         arrive = start.strftime("%-I:%M %p")
         away = not g.get("gym") or g["gym"].lower() == "away"
-        title = "%s %s %s" % (g["who"], "at" if away else "vs", g["opponent"])
+        title = "%s %s %s" % (g["who"], "at" if away and not g.get("neutral") else "vs", g["opponent"])  # neutral: tournament game at a third site
         where = (g.get("location") or g["opponent"]) if away else "%s, %s" % (g["gym"], loc)
         uid = hashlib.sha1(("game|%s|%s|%s" % (g["date"], g["team"], g["opponent"])).encode()).hexdigest()[:20] + "@mundyball.com"
         events.append((expand(g["team"]), [
