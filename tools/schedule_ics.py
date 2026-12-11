@@ -151,7 +151,7 @@ def build():
             "SUMMARY:" + esc("Jr. Mustangs Game: " + title + " · tip-off " + g["time"] + (" (%s)" % g["status"] if g.get("status") else "")),
             "STATUS:" + ("TENTATIVE" if g.get("status", "").lower() == "tentative" else "CONFIRMED"),
             "LOCATION:" + esc(where),
-            "DESCRIPTION:" + esc("%s%s · Arrive by %s · Tip-off %s\n%sTimes and gyms may change: https://www.mundyball.com/schedule" % ("Away · " if away else "", where, arrive, g["time"], (data.get("gameNote") + "\n") if data.get("gameNote") else "")),
+            "DESCRIPTION:" + esc("%s%s · Arrive by %s · Tip-off %s\n%sTimes and gyms may change: https://www.mundyball.com/schedule" % ("Away · " if away else "", where, arrive, g["time"], "".join(n + "\n" for n in g.get("notes") or []) + ((data.get("gameNote") + "\n") if data.get("gameNote") else ""))),
             "URL:https://www.mundyball.com/schedule", "END:VEVENT"]))
 
     for e in data.get("events") or []:  # "6:00 PM" (shown as 1 hour) or "6:00–7:00 PM"
