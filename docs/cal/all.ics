@@ -660,21 +660,6 @@ DESCRIPTION:North Gym · 5th Grade Boys · Red & Black\nTimes and gyms may
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:c732696eb329e1c9e9b3@mundyball.com
-DTSTAMP:20261213T120000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Jr. Mustangs Tournament: Spartan Sports Feeder Basketball Tourname
- nt (2 games per team)
-LOCATION:Ackerman Sports & Fitness Center\, 800 St Charles Rd\, Glen Ellyn
- \, IL
-DESCRIPTION:2 games per team · Times TBD\n6th Grade Girls Red\n6th Grade 
- Girls Black\nPlease arrive 30 minutes early to warm up and get ready for 
- your first game.\nTimes may change: https://www.mundyball.com/schedule
-TRANSP:TRANSPARENT
-URL:https://www.mundyball.com/schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:78c51a9fa723cc06ef23@mundyball.com
 DTSTAMP:20270124T120000Z
 DTSTART;VALUE=DATE:20270124
