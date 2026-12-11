@@ -154,19 +154,25 @@ def build():
             "DESCRIPTION:" + esc("%s%s · Arrive by %s · Tip-off %s\n%sTimes and gyms may change: https://www.mundyball.com/schedule" % ("Away · " if away else "", where, arrive, g["time"], "".join(n + "\n" for n in g.get("notes") or []) + ((data.get("gameNote") + "\n") if data.get("gameNote") else ""))),
             "URL:https://www.mundyball.com/schedule", "END:VEVENT"]))
 
-    for e in data.get("events") or []:  # "6:00 PM" (shown as 1 hour) or "6:00–7:00 PM"
+    for e in data.get("events") or []:  # "6:00 PM" (shown as 1 hour), "6:00–7:00 PM", or no time ("Time TBD") = all-day
         day = datetime.date.fromisoformat(e["date"])
-        tm = e["time"] if re.search(r"[–-]", e["time"]) else e["time"] + "–" + e["time"]
-        start, end = parse_range(day, tm)
-        if end <= start:
-            end = start + datetime.timedelta(hours=1)
         uid = hashlib.sha1(("event|%s|%s|%s" % (e["date"], e.get("team", "*"), e["title"])).encode()).hexdigest()[:20] + "@mundyball.com"
-        where = ("%s, %s" % (e["gym"], loc)) if e.get("gym") else loc
+        where = e.get("location") or (("%s, %s" % (e["gym"], loc)) if e.get("gym") else loc)
+        desc = "".join(n + "\n" for n in e.get("notes") or []) + "Times and places may change: https://www.mundyball.com/schedule"
+        if re.search(r"\d", e["time"]):
+            tm = e["time"] if re.search(r"[–-]", e["time"]) else e["time"] + "–" + e["time"]
+            start, end = parse_range(day, tm)
+            if end <= start:
+                end = start + datetime.timedelta(hours=1)
+            when = ["DTSTAMP:" + utc(start), "DTSTART:" + utc(start), "DTEND:" + utc(end)]
+        else:
+            when = ["DTSTAMP:" + day.strftime("%Y%m%dT120000Z"), "DTSTART;VALUE=DATE:" + day.strftime("%Y%m%d"),
+                    "DTEND;VALUE=DATE:" + (day + datetime.timedelta(days=1)).strftime("%Y%m%d"), "TRANSP:TRANSPARENT"]
         events.append((expand(e.get("team", "*")), [
-            "BEGIN:VEVENT", "UID:" + uid, "DTSTAMP:" + utc(start), "DTSTART:" + utc(start), "DTEND:" + utc(end),
+            "BEGIN:VEVENT", "UID:" + uid] + when + [
             "SUMMARY:" + esc("Jr. Mustangs: " + e["title"]),
             "LOCATION:" + esc(where),
-            "DESCRIPTION:" + esc("Times and places may change: https://www.mundyball.com/schedule"),
+            "DESCRIPTION:" + esc(desc),
             "URL:https://www.mundyball.com/schedule", "END:VEVENT"]))
 
     outdir = os.path.join(DOCS, "cal")

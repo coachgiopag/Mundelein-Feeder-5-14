@@ -274,6 +274,20 @@ DESCRIPTION:Away · Waukegan Fieldhouse · Arrive by 6:30 PM · Tip-off 7:
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:a95c4ac8f3ad58975264@mundyball.com
+DTSTAMP:20270228T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:Jr. Mustangs: Team Outing: UIC Men's Basketball vs Drake
+LOCATION:Credit Union 1 Arena\, Chicago — free round-trip bus from Munde
+ lein High School (1350 W Hawley Ave)
+DESCRIPTION:Tickets covered by the program\nPlease RSVP on Spond so we can
+  order buses\nGame time and bus pickup/return times to come\nTimes and pl
+ aces may change: https://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:01567b6ac871623a7994@mundyball.com
 DTSTAMP:20270109T160000Z
 DTSTART:20270109T160000Z

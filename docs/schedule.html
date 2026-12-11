@@ -609,7 +609,7 @@
       });
       EVENTS.forEach(function (e) {
         if (!matches(e.team)) return;
-        rows.push({ date: e.date, time: e.time, who: e.title, gym: e.gym || '', kind: 'Other', tag: e.tag || 'Event', past: e.date < today });
+        rows.push({ date: e.date, time: e.time, who: e.title, gym: e.gym || '', kind: 'Other', tag: e.tag || 'Event', lines: (e.location ? [e.location] : []).concat(e.notes || []), past: e.date < today });
       });
       // Show filter: Games, Practices (open gym times included), Tournaments. Other events show only under All.
       rows = rows.filter(function (r) {
