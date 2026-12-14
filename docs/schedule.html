@@ -626,7 +626,7 @@
         else if (r.kind === 'Practice') n.p++; else if (r.kind === 'Other') n.o++;
       });
       var pl = function (c, one, many) { return '<strong>' + c + '</strong> ' + (c === 1 ? one : many); };
-      document.getElementById('sched-counts').innerHTML = loaded ? 'Team event totals: ' + [pl(n.p, 'practice', 'practices'), pl(n.g, 'game', 'games'), pl(n.t, 'tournament', 'tournaments')]
+      document.getElementById('sched-counts').innerHTML = loaded ? 'Season totals (past &amp; upcoming): ' + [pl(n.p, 'practice', 'practices'), pl(n.g, 'game', 'games'), pl(n.t, 'tournament', 'tournaments')]
         .concat(n.o ? [pl(n.o, 'other event', 'other events')] : []).join(' · ') : '';
       rows.forEach(function (r) { r.box = r.date + '|' + (r.end || ''); });
       function gymRank(g) { return /^Main/i.test(g || '') ? 0 : /^North/i.test(g || '') ? 1 : 2; }  // same time: Main Gym above North Gym
