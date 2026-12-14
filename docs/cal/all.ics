@@ -1473,20 +1473,6 @@ DESCRIPTION:Away · Canlan Libertyville · Red Court · Arrive by 6:30 PM
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:4c623a4acdcbfe8ced5a@mundyball.com
-DTSTAMP:20270123T191500Z
-DTSTART:20270123T191500Z
-DTEND:20270123T204500Z
-SUMMARY:Jr. Mustangs Game: 8th Grade Girls at Lake Forest · tip-off 1:45 
- PM
-STATUS:CONFIRMED
-LOCATION:Lake Forest West Campus
-DESCRIPTION:Away · Lake Forest West Campus · Arrive by 1:15 PM · Tip-of
- f 1:45 PM\nPlease arrive 30 minutes early to warm up and get ready for yo
- ur game.\nTimes and gyms may change: https://www.mundyball.com/schedule
-URL:https://www.mundyball.com/schedule
-END:VEVENT
-BEGIN:VEVENT
 UID:211d616ec89b8b809d7a@mundyball.com
 DTSTAMP:20270128T234500Z
 DTSTART:20270128T234500Z
