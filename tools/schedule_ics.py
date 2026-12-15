@@ -130,7 +130,8 @@ def build():
         events.append((expand(tn["team"]), [
             "BEGIN:VEVENT", "UID:" + uid, "DTSTAMP:" + d0.strftime("%Y%m%dT120000Z"),
             "DTSTART;VALUE=DATE:" + d0.strftime("%Y%m%d"), "DTEND;VALUE=DATE:" + d1.strftime("%Y%m%d"),
-            "SUMMARY:" + esc("Jr. Mustangs Tournament: %s (%s)" % (tn["name"], tn.get("games", "games TBD"))),
+            "SUMMARY:" + esc("Jr. Mustangs Tournament: %s (%s)" % (tn["name"], tn.get("games", "games TBD")) + (" (%s)" % tn["status"] if tn.get("status") else "")),
+            "STATUS:" + ("TENTATIVE" if tn.get("status", "").lower() == "tentative" else "CONFIRMED"),
             "LOCATION:" + esc(tn["location"]),
             "DESCRIPTION:" + esc(desc),
             "TRANSP:TRANSPARENT",

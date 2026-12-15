@@ -179,6 +179,7 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 SUMMARY:Jr. Mustangs Tournament: Grant Jr. Bulldogs Winter Classic (3 game
  s per team)
+STATUS:CONFIRMED
 LOCATION:Fox Lake\, IL
 DESCRIPTION:3 games per team · Times TBD\n4th Grade Boys Red\n4th Grade B
  oys Black\n5th Grade Boys Red\n5th Grade Boys Black\n6th Grade Boys Red\n
@@ -195,6 +196,7 @@ DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Jr. Mustangs Tournament: Prospect Boys Feeder Shootout (2 games pe
  r team)
+STATUS:CONFIRMED
 LOCATION:Prospect High School\, 801 W Kensington Rd\, Mount Prospect\, IL 
  60056
 DESCRIPTION:2 games per team · Times TBD\n6th Grade Boys Red\n6th Grade B
@@ -210,6 +212,7 @@ DTSTAMP:20270306T120000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270308
 SUMMARY:Jr. Mustangs Tournament: McHenry Tournament (4 games per team)
+STATUS:CONFIRMED
 LOCATION:McHenry High School\, McHenry\, IL
 DESCRIPTION:4 games per team · Times TBD\n4th Grade Boys Red\n4th Grade B
  oys Black\n5th Grade Boys Red\n5th Grade Boys Black\n6th Grade Boys Red\n
@@ -226,6 +229,7 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270119
 SUMMARY:Jr. Mustangs Tournament: Glenbrook North Spartans Feeder Tourney (
  MLK) (games TBD)
+STATUS:CONFIRMED
 LOCATION:North Shore Sports Center\, 1900 Old Willow Rd\, Northbrook\, IL 
  60062
 DESCRIPTION:Times TBD\n7th Grade Boys Red\nHosted by Glenbrook North Feede
