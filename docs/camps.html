@@ -843,7 +843,7 @@
           </div>
           <div id="wc-spots" aria-live="polite" style="display:none; margin-top:10px; padding:12px 16px; border:2px solid var(--mustang-red); border-radius:10px; background:#fff; font-weight:600;">
             <div style="font-size:0.85em; text-transform:uppercase; letter-spacing:0.04em; opacity:0.7; margin-bottom:4px;">Spots remaining (<span id="wc-cap">36</span> per session)</div>
-            <div><span id="wc-spots-am"></span> &nbsp;·&nbsp; <span id="wc-spots-pm"></span></div>
+            <div><span id="wc-spots-am"></span> &nbsp;·&nbsp; <span id="wc-spots-pm"></span> &nbsp;·&nbsp; <span id="wc-spots-full"></span></div>
           </div>
           <span class="hint" style="display:block; margin-top:8px;"><strong>Full day campers:</strong> we strongly recommend packing a lunch to eat between the AM &amp; PM sessions. A coach supervises lunch from 11:45 to 12:15.<br>Because peanut and tree nut allergies can be life-threatening, in order to limit cross-contamination, we kindly ask that you not pack peanut butter or other nut-based foods.</span>
         </div>
@@ -883,8 +883,8 @@
 
       <div class="wc-side">
       <div id="wc-closed-note" style="display:none; padding: 20px 22px; border: 2px solid var(--mustang-red); border-radius: 12px; background: #fff; margin-bottom: 18px;">
-        <h3 style="font-weight:900; font-size:18px; text-transform:uppercase; color:var(--mustang-charcoal); margin:0 0 8px;">Sign-ups opening soon</h3>
-        <p style="font-weight:500; font-size:15px; line-height:1.55; color:var(--fg-2); margin:0;">Check back soon. We'll post here as soon as sign-ups open. Questions before then? Email <a href="mailto:jrmustangsfeeder@gmail.com" style="color:var(--mustang-red);">jrmustangsfeeder@gmail.com</a>.</p>
+        <h3 id="wc-closed-title" style="font-weight:900; font-size:18px; text-transform:uppercase; color:var(--mustang-charcoal); margin:0 0 8px;">Sign-ups opening soon</h3>
+        <p id="wc-closed-body" style="font-weight:500; font-size:15px; line-height:1.55; color:var(--fg-2); margin:0;">Check back soon. We'll post here as soon as sign-ups open. Questions before then? Email <a href="mailto:jrmustangsfeeder@gmail.com" style="color:var(--mustang-red);">jrmustangsfeeder@gmail.com</a>.</p>
       </div>
       <aside class="reg-side" style="position:static;">
         <div class="summary-card">
@@ -1331,12 +1331,23 @@
   // No preview bypass: while WINTER_SIGNUPS_OPEN is false nobody can submit. Sends to Web3Forms, then copies to the Sheet ('wintercamp' tab).
   (function(){
     var WINTER_SIGNUPS_OPEN = true;   // opened by the program director on 2026-11-16
+    // Registration closes automatically Sunday, Dec 20, 2026 at 11:59 PM Central (set by the program director on 2026-12-18).
+    var WINTER_CLOSES_AT = new Date('2026-12-20T23:59:59-06:00');
     var form = document.getElementById('wc-form');
     var btn = document.getElementById('wc-submit-btn');
     var success = document.getElementById('wc-success');
     if (!form || !btn || !success) return;
-    var isOpen = WINTER_SIGNUPS_OPEN;
+    function pastDeadline(){ return Date.now() > WINTER_CLOSES_AT.getTime(); }
+    var deadlinePassed = pastDeadline();
+    var isOpen = WINTER_SIGNUPS_OPEN && !deadlinePassed;
     if (!isOpen) {
+      if (deadlinePassed) {
+        document.getElementById('wc-closed-title').textContent = 'Registration is closed';
+        document.getElementById('wc-closed-body').innerHTML = 'Winter Feeder Camp registration closed Sunday, Dec 20 at 11:59 PM. Questions? Email <a href="mailto:jrmustangsfeeder@gmail.com" style="color:var(--mustang-red);">jrmustangsfeeder@gmail.com</a>.';
+        document.getElementById('wc-open-line').textContent = 'Registration is closed.';
+        var ct = document.getElementById('wc-crumb-text');
+        if (ct) ct.textContent = 'Winter Camp 2026 · Registration Closed';
+      }
       form.style.opacity = '0.4';
       form.style.filter = 'grayscale(1)';
       form.style.pointerEvents = 'none';
@@ -1346,7 +1357,7 @@
       form.addEventListener('submit', function (e) { e.preventDefault(); e.stopImmediatePropagation(); }, true);
       return;
     }
-    document.getElementById('wc-open-line').textContent = 'Sign-ups are open.';
+    document.getElementById('wc-open-line').textContent = 'Sign-ups are open. Registration closes Sunday, Dec 20 at 11:59 PM.';
     var crumbText = document.getElementById('wc-crumb-text');
     if (crumbText) {
       crumbText.textContent = 'Winter Camp 2026 · Registration Open';
@@ -1384,6 +1395,8 @@
               var el = document.getElementById('wc-spots-' + k.toLowerCase());
               el.textContent = k + ' session: ' + (spots[k] <= 0 ? 'FULL' : spots[k] + ' of ' + cap + ' left');
             });
+            var fullDay = Math.min(spots.AM, spots.PM);   // a full day needs both an AM and a PM spot
+            document.getElementById('wc-spots-full').textContent = 'Full day: ' + (fullDay <= 0 ? 'FULL' : fullDay + ' left');
             box.style.display = 'block';
           }
           if (sessionSel.selectedOptions[0] && sessionSel.selectedOptions[0].disabled) sessionSel.value = '';
@@ -1413,6 +1426,7 @@
     form.addEventListener('submit', function(e){
       e.preventDefault();
       var old = document.getElementById('wc-error'); if (old) old.remove();
+      if (pastDeadline()) { showError('Sorry, Winter Feeder Camp registration closed Sunday, Dec 20 at 11:59 PM. Email jrmustangsfeeder@gmail.com with questions.'); btn.disabled = true; return; }
       btn.disabled = true;
       btn.textContent = 'Submitting…';
       var fd = new FormData(form);
