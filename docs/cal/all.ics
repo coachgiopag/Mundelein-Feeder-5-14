@@ -540,22 +540,10 @@ DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\nTimes and gyms may
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:ca11bc7bd20f3a0bf7e9@mundyball.com
+UID:aaa240dd77fb3bcbe0eb@mundyball.com
 DTSTAMP:20270105T014500Z
 DTSTART:20270105T014500Z
 DTEND:20270105T030000Z
-SUMMARY:Jr. Mustangs Practice: 4th Grade Boys · Red & Black
-LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
- , IL 60060
-DESCRIPTION:North Gym · 4th Grade Boys · Red & Black\nTimes and gyms may
-  change: https://www.mundyball.com/schedule
-URL:https://www.mundyball.com/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:ab64bd8c0caa24ece172@mundyball.com
-DTSTAMP:20270106T000000Z
-DTSTART:20270106T000000Z
-DTEND:20270106T011500Z
 SUMMARY:Jr. Mustangs Practice: 5th Grade Boys · Red & Black
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
  , IL 60060
@@ -564,14 +552,26 @@ DESCRIPTION:North Gym · 5th Grade Boys · Red & Black\nTimes and gyms may
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:f8ee02b5112b36462296@mundyball.com
+UID:8880dae6074ff190ccab@mundyball.com
+DTSTAMP:20270106T000000Z
+DTSTART:20270106T000000Z
+DTEND:20270106T011500Z
+SUMMARY:Jr. Mustangs Practice: 4th Grade Boys · Red & Black
+LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
+ , IL 60060
+DESCRIPTION:North Gym · 4th Grade Boys · Red & Black\nTimes and gyms may
+  change: https://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:ed2d5e34367e8c3b44a5@mundyball.com
 DTSTAMP:20270106T011500Z
 DTSTART:20270106T011500Z
 DTEND:20270106T023000Z
-SUMMARY:Jr. Mustangs Practice: 6th Grade Boys · Red & Black
+SUMMARY:Jr. Mustangs Practice: 5th Grade Boys · Red & Black
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
  , IL 60060
-DESCRIPTION:North Gym · 6th Grade Boys · Red & Black\nTimes and gyms may
+DESCRIPTION:North Gym · 5th Grade Boys · Red & Black\nTimes and gyms may
   change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
