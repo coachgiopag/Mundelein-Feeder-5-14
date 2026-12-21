@@ -109,7 +109,8 @@ def build():
                 "DTSTAMP:" + utc(start),
                 "DTSTART:" + utc(start),
                 "DTEND:" + utc(end),
-                "SUMMARY:" + esc("Jr. Mustangs %s: %s" % (kind, who)),
+                "SUMMARY:" + esc("Jr. Mustangs %s: %s" % (kind, who) + (" (%s)" % s["status"] if s.get("status") else "")),
+                "STATUS:" + ("TENTATIVE" if s.get("status", "").lower() == "tentative" else "CONFIRMED"),
                 "LOCATION:" + esc("%s, %s" % (gym, loc)),
                 "DESCRIPTION:" + esc("%s · %s\nTimes and gyms may change: https://www.mundyball.com/schedule" % (gym, who)),
                 "URL:https://www.mundyball.com/schedule",
@@ -171,7 +172,8 @@ def build():
                     "DTEND;VALUE=DATE:" + (day + datetime.timedelta(days=1)).strftime("%Y%m%d"), "TRANSP:TRANSPARENT"]
         events.append((expand(e.get("team", "*")), [
             "BEGIN:VEVENT", "UID:" + uid] + when + [
-            "SUMMARY:" + esc("Jr. Mustangs: " + e["title"]),
+            "SUMMARY:" + esc("Jr. Mustangs: " + e["title"] + (" (%s)" % e["status"] if e.get("status") else "")),
+            "STATUS:" + ("TENTATIVE" if e.get("status", "").lower() == "tentative" else "CONFIRMED"),
             "LOCATION:" + esc(where),
             "DESCRIPTION:" + esc(desc),
             "URL:https://www.mundyball.com/schedule", "END:VEVENT"]))

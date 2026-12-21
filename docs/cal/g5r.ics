@@ -14,6 +14,7 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
 SUMMARY:Jr. Mustangs: Team Outing: UIC Men's Basketball vs Drake
+STATUS:CONFIRMED
 LOCATION:Credit Union 1 Arena\, Chicago — free round-trip bus from Munde
  lein High School (1350 W Hawley Ave)
 DESCRIPTION:Tickets covered by the program\nPlease RSVP on Spond so we can
@@ -26,7 +27,8 @@ UID:01567b6ac871623a7994@mundyball.com
 DTSTAMP:20270109T160000Z
 DTSTART:20270109T160000Z
 DTEND:20270109T203000Z
-SUMMARY:Jr. Mustangs: Picture Day · All Levels
+SUMMARY:Jr. Mustangs: Picture Day · All Levels (Tentative)
+STATUS:TENTATIVE
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Times and places may change: https://www.mundyball.com/schedul

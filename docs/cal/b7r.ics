@@ -14,6 +14,7 @@ DTSTART:20261120T023000Z
 DTEND:20261120T034500Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black\, plus 8th Gr
  ade Boys & Girls
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 8th Grade Boy
@@ -26,6 +27,7 @@ DTSTAMP:20261121T191500Z
 DTSTART:20261121T191500Z
 DTEND:20261121T201500Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black
+STATUS:CONFIRMED
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
  , IL 60060
 DESCRIPTION:North Gym · 7th Grade Boys · Red & Black\nTimes and gyms may
@@ -38,6 +40,7 @@ DTSTAMP:20261201T014500Z
 DTSTART:20261201T014500Z
 DTEND:20261201T030000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black
+STATUS:CONFIRMED
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
  , IL 60060
 DESCRIPTION:North Gym · 7th Grade Boys · Red & Black\nTimes and gyms may
@@ -51,6 +54,7 @@ DTSTART:20261203T013000Z
 DTEND:20261203T024500Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black\, plus 6th Gr
  ade Girls · Red & Black
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 6th Grade Gir
@@ -65,6 +69,7 @@ DTSTART:20261208T021500Z
 DTEND:20261208T033000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black\, plus 8th Gr
  ade Boys & Girls
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 8th Grade Boy
@@ -77,6 +82,7 @@ DTSTAMP:20261210T234500Z
 DTSTART:20261210T234500Z
 DTEND:20261211T010000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black
+STATUS:CONFIRMED
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
  , IL 60060
 DESCRIPTION:North Gym · 7th Grade Boys · Red & Black\nTimes and gyms may
@@ -90,6 +96,7 @@ DTSTART:20261215T021500Z
 DTEND:20261215T033000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black\, plus 8th Gr
  ade Boys & Girls
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 8th Grade Boy
@@ -103,6 +110,7 @@ DTSTART:20261216T021500Z
 DTEND:20261216T033000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black\, plus 8th Gr
  ade Boys & Girls
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 8th Grade Boy
@@ -116,6 +124,7 @@ DTSTART:20261223T003000Z
 DTEND:20261223T020000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black\, plus 8th Gr
  ade Boys & Girls
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 8th Grade Boy
@@ -129,6 +138,7 @@ DTSTART:20261224T003000Z
 DTEND:20261224T020000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys & 6th Grade Girls · Red & B
  lack
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys & 6th Grade Girls · Red & Black\nT
@@ -142,6 +152,7 @@ DTSTART:20270101T193000Z
 DTEND:20270101T210000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys & 6th Grade Girls · Red & B
  lack
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys & 6th Grade Girls · Red & Black\nT
@@ -154,6 +165,7 @@ DTSTAMP:20270105T014500Z
 DTSTART:20270105T014500Z
 DTEND:20270105T030000Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\nTimes and gyms may 
@@ -165,7 +177,8 @@ UID:f331821fa1f6e2d72ff5@mundyball.com
 DTSTAMP:20270109T223000Z
 DTSTART:20270109T223000Z
 DTEND:20270110T000000Z
-SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black
+SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black (Tentative)
+STATUS:TENTATIVE
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\nTimes and gyms may 
@@ -369,6 +382,7 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
 SUMMARY:Jr. Mustangs: Team Outing: UIC Men's Basketball vs Drake
+STATUS:CONFIRMED
 LOCATION:Credit Union 1 Arena\, Chicago — free round-trip bus from Munde
  lein High School (1350 W Hawley Ave)
 DESCRIPTION:Tickets covered by the program\nPlease RSVP on Spond so we can
@@ -381,7 +395,8 @@ UID:01567b6ac871623a7994@mundyball.com
 DTSTAMP:20270109T160000Z
 DTSTART:20270109T160000Z
 DTEND:20270109T203000Z
-SUMMARY:Jr. Mustangs: Picture Day · All Levels
+SUMMARY:Jr. Mustangs: Picture Day · All Levels (Tentative)
+STATUS:TENTATIVE
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Times and places may change: https://www.mundyball.com/schedul
