@@ -834,13 +834,14 @@ DTSTAMP:20270116T120000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270119
 SUMMARY:Jr. Mustangs Tournament: Glenbrook North Spartans Feeder Tourney (
- MLK) (games TBD)
+ MLK) (4 guaranteed games (up to 6 with wins))
 STATUS:CONFIRMED
 LOCATION:North Shore Sports Center\, 1900 Old Willow Rd\, Northbrook\, IL 
  60062
-DESCRIPTION:Times TBD\n7th Grade Boys Red\nHosted by Glenbrook North Feede
- r (GBN)\nPlease arrive 30 minutes early to warm up and get ready for your
-  first game.\nTimes may change: https://www.mundyball.com/schedule
+DESCRIPTION:4 guaranteed games (up to 6 with wins) · Times TBD\n7th Grade
+  Boys Red\nHosted by Glenbrook North Feeder (GBN)\nPlease arrive 30 minut
+ es early to warm up and get ready for your first game.\nTimes may change:
+  https://www.mundyball.com/schedule
 TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
