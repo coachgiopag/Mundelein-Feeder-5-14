@@ -487,7 +487,8 @@
     .sd-gym .sd-tag { margin-right: 0; }
     .sd-slot { display: grid; grid-template-columns: 150px 1fr; gap: 14px; padding: 12px 16px; border-top: 1px solid var(--mustang-gray-50); }
     .sd-slot:first-of-type { border-top: 0; }
-    .sd-time { font-weight: 700; font-size: 15px; color: var(--mustang-charcoal-900); white-space: nowrap; }
+    .sd-time { font-weight: 700; font-size: 15px; line-height: 1.35; color: var(--mustang-charcoal-900); white-space: normal; overflow-wrap: break-word; min-width: 0; }
+    .sd-time .tp { display: block; }
     .sd-who { font-weight: 500; font-size: 15px; line-height: 1.45; color: var(--mustang-charcoal-900); }
     .sd-tag { display: inline-block; font-weight: 800; font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; background: var(--mustang-red); border-radius: 4px; padding: 3px 7px; margin-right: 8px; vertical-align: 2px; }
     .sd-who.tba .sd-tag { font-style: normal; }
@@ -654,7 +655,7 @@
         html += '<div class="sched-day"><div class="sd-head"><span class="sd-date">' + (end ? spanLabel(day, end) : DOW[d.getDay()] + ', ' + MON[d.getMonth()].slice(0, 3) + ' ' + d.getDate()) +
           '</span><span class="sd-gym">' + headList.map(gymTags).join('') + '</span></div>';
         items.forEach(function (r) {
-          html += '<div class="sd-slot"><span class="sd-time">' + esc(r.time) + '</span><span class="sd-who' + (r.tba ? ' tba' : '') + '">' +
+          html += '<div class="sd-slot"><span class="sd-time">' + String(r.time).split(' · ').map(function (t) { return '<span class="tp">' + esc(t) + '</span>'; }).join('') + '</span><span class="sd-who' + (r.tba ? ' tba' : '') + '">' +
             (r.kind === 'Game' ? '<span class="sd-tag">' + esc(r.tag || 'Game') + '</span>' + (r.status ? '<span class="sd-tag tentative">' + esc(r.status) + '</span>' : '') : ((r.tba || r.kind === 'Practice') ? '<span class="sd-tag practice">Practice</span>' : r.kind === 'Other' ? '<span class="sd-tag other">' + esc(r.tag) + '</span>' : '') + (r.status ? '<span class="sd-tag tentative">' + esc(r.status) + '</span>' : '')) +
             (r.gym ? gymTags(r.gym) : r.kind === 'Game' ? gymTags('Away') : '')  /* home rows: gym tag; away games & tournaments: AWAY */ + esc(r.who) +
             (r.lines || []).map(function (l) { return '<span class="sd-where">' + esc(l) + '</span>'; }).join('') +
