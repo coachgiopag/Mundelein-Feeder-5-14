@@ -100,6 +100,7 @@ def build():
             if not codes:  # period not assigned to a team yet
                 continue
             kind = slot[3] if len(slot) > 3 else "Practice"
+            status = (slot[5] if len(slot) > 5 and slot[5] else "") or s.get("status", "")
             gym = slot[4] if len(slot) > 4 and slot[4] else s["gym"]
             start, end = parse_range(day, time)
             uid = hashlib.sha1(("%s|%s|%s|%s" % (s["date"], time, who, s["gym"])).encode()).hexdigest()[:20] + "@mundyball.com"
@@ -109,8 +110,8 @@ def build():
                 "DTSTAMP:" + utc(start),
                 "DTSTART:" + utc(start),
                 "DTEND:" + utc(end),
-                "SUMMARY:" + esc("Jr. Mustangs %s: %s" % (kind, who) + (" (%s)" % s["status"] if s.get("status") else "")),
-                "STATUS:" + ("TENTATIVE" if s.get("status", "").lower() == "tentative" else "CONFIRMED"),
+                "SUMMARY:" + esc("Jr. Mustangs %s: %s" % (kind, who) + (" (%s)" % status if status else "")),
+                "STATUS:" + ("TENTATIVE" if status.lower() == "tentative" else "CONFIRMED"),
                 "LOCATION:" + esc("%s, %s" % (gym, loc)),
                 "DESCRIPTION:" + esc("%s · %s\nTimes and gyms may change: https://www.mundyball.com/schedule" % (gym, who)),
                 "URL:https://www.mundyball.com/schedule",

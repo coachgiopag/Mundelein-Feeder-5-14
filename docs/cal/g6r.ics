@@ -172,30 +172,42 @@ DESCRIPTION:Main Gym · 6th Grade Girls · Red & Black\nTimes and gyms may
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:3ce654526a5ce4752b23@mundyball.com
-DTSTAMP:20270109T223000Z
-DTSTART:20270109T223000Z
-DTEND:20270110T000000Z
+UID:5297850ad44f53e33dfa@mundyball.com
+DTSTAMP:20270109T214500Z
+DTSTART:20270109T214500Z
+DTEND:20270109T230000Z
 SUMMARY:Jr. Mustangs Practice: 6th Grade Girls · Red & Black (Tentative)
 STATUS:TENTATIVE
-LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
-  IL 60060
-DESCRIPTION:Main Gym · 6th Grade Girls · Red & Black\nTimes and gyms may
-  change: https://www.mundyball.com/schedule
+LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
+ , IL 60060
+DESCRIPTION:North Gym · 6th Grade Girls · Red & Black\nTimes and gyms ma
+ y change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:792e721dd883d525a643@mundyball.com
-DTSTAMP:20270111T234500Z
-DTSTART:20270111T234500Z
-DTEND:20270112T010000Z
-SUMMARY:Jr. Mustangs Practice: 4th Grade Boys & 6th Grade Girls · Red & B
- lack
+UID:ebdcd82791dec856b0a9@mundyball.com
+DTSTAMP:20270115T014500Z
+DTSTART:20270115T014500Z
+DTEND:20270115T030000Z
+SUMMARY:Jr. Mustangs Practice: 6th Grade Girls · Red & Black
 STATUS:CONFIRMED
-LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
-  IL 60060
-DESCRIPTION:Main Gym · 4th Grade Boys & 6th Grade Girls · Red & Black\nT
- imes and gyms may change: https://www.mundyball.com/schedule
+LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
+ , IL 60060
+DESCRIPTION:North Gym · 6th Grade Girls · Red & Black\nTimes and gyms ma
+ y change: https://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:51c476ec7f67f2c6a27a@mundyball.com
+DTSTAMP:20270123T143000Z
+DTSTART:20270123T143000Z
+DTEND:20270123T154500Z
+SUMMARY:Jr. Mustangs Practice: 6th Grade Girls · Red & Black
+STATUS:CONFIRMED
+LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
+ , IL 60060
+DESCRIPTION:North Gym · 6th Grade Girls · Red & Black\nTimes and gyms ma
+ y change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT

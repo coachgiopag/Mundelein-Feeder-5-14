@@ -173,12 +173,25 @@ DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\nTimes and gyms may
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:f331821fa1f6e2d72ff5@mundyball.com
-DTSTAMP:20270109T223000Z
-DTSTART:20270109T223000Z
-DTEND:20270110T000000Z
+UID:fb222e6ea390ad78ef57@mundyball.com
+DTSTAMP:20270109T203000Z
+DTSTART:20270109T203000Z
+DTEND:20270109T214500Z
 SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black (Tentative)
 STATUS:TENTATIVE
+LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
+ , IL 60060
+DESCRIPTION:North Gym · 7th Grade Boys · Red & Black\nTimes and gyms may
+  change: https://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:9dfa8dd3255b84d866a1@mundyball.com
+DTSTAMP:20270115T014500Z
+DTSTART:20270115T014500Z
+DTEND:20270115T030000Z
+SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\nTimes and gyms may 
@@ -186,17 +199,16 @@ DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\nTimes and gyms may
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:fb53b35f7d0e5b0c4333@mundyball.com
-DTSTAMP:20270112T021500Z
-DTSTART:20270112T021500Z
-DTEND:20270112T033000Z
-SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black\, plus 8th Gr
- ade Boys & Girls
+UID:db4f846c5bd256a58f01@mundyball.com
+DTSTAMP:20270123T143000Z
+DTSTART:20270123T143000Z
+DTEND:20270123T154500Z
+SUMMARY:Jr. Mustangs Practice: 4th & 7th Grade Boys · Red & Black
 STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
-DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 8th Grade Boy
- s & Girls\nTimes and gyms may change: https://www.mundyball.com/schedule
+DESCRIPTION:Main Gym · 4th & 7th Grade Boys · Red & Black\nTimes and gym
+ s may change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT

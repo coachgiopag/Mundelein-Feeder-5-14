@@ -172,10 +172,10 @@ DESCRIPTION:Main Gym · 8th Grade Boys & Girls\nTimes and gyms may change:
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:8d1118cc36b60070411c@mundyball.com
-DTSTAMP:20270109T200000Z
-DTSTART:20270109T200000Z
-DTEND:20270109T211500Z
+UID:279bb9d18342dfdeb39c@mundyball.com
+DTSTAMP:20270109T191500Z
+DTSTART:20270109T191500Z
+DTEND:20270109T203000Z
 SUMMARY:Jr. Mustangs Practice: 8th Grade Boys & Girls (Tentative)
 STATUS:TENTATIVE
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
@@ -185,30 +185,16 @@ DESCRIPTION:North Gym · 8th Grade Boys & Girls\nTimes and gyms may change
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:fb53b35f7d0e5b0c4333@mundyball.com
-DTSTAMP:20270112T021500Z
-DTSTART:20270112T021500Z
-DTEND:20270112T033000Z
-SUMMARY:Jr. Mustangs Practice: 7th Grade Boys · Red & Black\, plus 8th Gr
- ade Boys & Girls
+UID:7e5b490e93a7d6b12c3d@mundyball.com
+DTSTAMP:20270119T014500Z
+DTSTART:20270119T014500Z
+DTEND:20270119T030000Z
+SUMMARY:Jr. Mustangs Practice: 8th Grade Boys & Girls
 STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
-DESCRIPTION:Main Gym · 7th Grade Boys · Red & Black\, plus 8th Grade Boy
- s & Girls\nTimes and gyms may change: https://www.mundyball.com/schedule
-URL:https://www.mundyball.com/schedule
-END:VEVENT
-BEGIN:VEVENT
-UID:1dfb842f4e3242d8f1b6@mundyball.com
-DTSTAMP:20270113T014500Z
-DTSTART:20270113T014500Z
-DTEND:20270113T030000Z
-SUMMARY:Jr. Mustangs Practice: 8th Grade Boys & Girls
-STATUS:CONFIRMED
-LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
- , IL 60060
-DESCRIPTION:North Gym · 8th Grade Boys & Girls\nTimes and gyms may change
- : https://www.mundyball.com/schedule
+DESCRIPTION:Main Gym · 8th Grade Boys & Girls\nTimes and gyms may change:
+  https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT

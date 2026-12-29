@@ -152,10 +152,10 @@ DESCRIPTION:Main Gym · 4th & 6th Grade Boys · Red & Black\nTimes and gym
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:2d0ffb26d69989c080d3@mundyball.com
-DTSTAMP:20270109T211500Z
-DTSTART:20270109T211500Z
-DTEND:20270109T223000Z
+UID:3b317242c133fc18aa0c@mundyball.com
+DTSTAMP:20270109T180000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T191500Z
 SUMMARY:Jr. Mustangs Practice: 6th Grade Boys · Red & Black (Tentative)
 STATUS:TENTATIVE
 LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
@@ -165,16 +165,29 @@ DESCRIPTION:North Gym · 6th Grade Boys · Red & Black\nTimes and gyms may
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:3063896acb6ce632f620@mundyball.com
-DTSTAMP:20270112T010000Z
-DTSTART:20270112T010000Z
-DTEND:20270112T021500Z
-SUMMARY:Jr. Mustangs Practice: 5th & 6th Grade Boys · Red & Black
+UID:8b5c27fac54f3830a643@mundyball.com
+DTSTAMP:20270116T014500Z
+DTSTART:20270116T014500Z
+DTEND:20270116T030000Z
+SUMMARY:Jr. Mustangs Practice: 6th Grade Boys · Red & Black
 STATUS:CONFIRMED
-LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
-  IL 60060
-DESCRIPTION:Main Gym · 5th & 6th Grade Boys · Red & Black\nTimes and gym
- s may change: https://www.mundyball.com/schedule
+LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
+ , IL 60060
+DESCRIPTION:North Gym · 6th Grade Boys · Red & Black\nTimes and gyms may
+  change: https://www.mundyball.com/schedule
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:ed568296fbd2e561ec27@mundyball.com
+DTSTAMP:20270123T154500Z
+DTSTART:20270123T154500Z
+DTEND:20270123T170000Z
+SUMMARY:Jr. Mustangs Practice: 6th Grade Boys · Red & Black
+STATUS:CONFIRMED
+LOCATION:North Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\
+ , IL 60060
+DESCRIPTION:North Gym · 6th Grade Boys · Red & Black\nTimes and gyms may
+  change: https://www.mundyball.com/schedule
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
