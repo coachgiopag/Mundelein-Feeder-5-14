@@ -348,12 +348,12 @@ DESCRIPTION:Tickets covered by the program\nPlease RSVP on Spond so we can
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
-UID:01567b6ac871623a7994@mundyball.com
-DTSTAMP:20270109T160000Z
-DTSTART:20270109T160000Z
-DTEND:20270109T203000Z
-SUMMARY:Jr. Mustangs: Picture Day · All Levels (Tentative)
-STATUS:TENTATIVE
+UID:b07d5834fee4b4762c59@mundyball.com
+DTSTAMP:20270118T210000Z
+DTSTART:20270118T210000Z
+DTEND:20270119T014500Z
+SUMMARY:Jr. Mustangs: Picture Day · All Levels
+STATUS:CONFIRMED
 LOCATION:Main Gym\, Mundelein High School\, 1350 W Hawley St\, Mundelein\,
   IL 60060
 DESCRIPTION:Times and places may change: https://www.mundyball.com/schedul
