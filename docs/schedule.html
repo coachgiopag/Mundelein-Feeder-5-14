@@ -498,6 +498,7 @@
     .sd-tag.other { background: var(--mustang-charcoal-900); }
     .sd-teams { display: block; margin-top: 6px; padding-left: 10px; border-left: 3px solid var(--mustang-red); }
     .sd-teams span { display: block; font-weight: 600; font-size: 14px; line-height: 1.5; color: var(--mustang-charcoal-900); }
+    .sd-teams .tt { font-style: normal; font-weight: 500; color: var(--mustang-red); margin-left: 8px; }
     .sd-where { display: block; font-weight: 600; font-size: 13px; color: var(--fg-2); margin-top: 2px; }
     .sd-who.tba { color: var(--fg-2); font-style: italic; }
     .sched-empty { font-weight: 600; font-size: 15px; color: var(--fg-2); padding: 18px 0; margin: 0; }
@@ -604,7 +605,9 @@
         if (GAMENOTE) lines.push(GAMENOTE.replace('for your game', 'for your first game'));
         // One line per team playing (only the selected team's when filtered).
         var teams = expand(t.team).filter(teamOk).map(function (x) {
-          return GR[x.n] + ' Grade ' + (x.g === 'B' ? 'Boys' : 'Girls') + (x.c ? ' ' + (x.c === 'R' ? 'Red' : 'Black') : '');
+          var name = GR[x.n] + ' Grade ' + (x.g === 'B' ? 'Boys' : 'Girls') + (x.c ? ' ' + (x.c === 'R' ? 'Red' : 'Black') : '');
+          var tt = t.teamTimes && t.teamTimes[x.g + x.n + (x.c || '')];   // optional per-team game times
+          return { n: name, t: tt || '' };
         });
         rows.push({ date: t.start, end: t.end && t.end !== t.start ? t.end : '', time: t.times || 'Times TBD', who: t.name, gym: '', kind: 'Game', tag: 'Tournament', status: t.status || '', lines: lines, teams: teams, perTeam: parseInt(t.games, 10) || 0, past: (t.end || t.start) < today });
       });
@@ -659,7 +662,7 @@
             (r.kind === 'Game' ? '<span class="sd-tag">' + esc(r.tag || 'Game') + '</span>' + (r.status ? '<span class="sd-tag tentative">' + esc(r.status) + '</span>' : '') : ((r.tba || r.kind === 'Practice') ? '<span class="sd-tag practice">Practice</span>' : r.kind === 'Other' ? '<span class="sd-tag other">' + esc(r.tag) + '</span>' : '') + (r.status ? '<span class="sd-tag tentative">' + esc(r.status) + '</span>' : '')) +
             (r.gym ? gymTags(r.gym) : r.kind === 'Game' ? gymTags('Away') : '')  /* home rows: gym tag; away games & tournaments: AWAY */ + esc(r.who) +
             (r.lines || []).map(function (l) { return '<span class="sd-where">' + esc(l) + '</span>'; }).join('') +
-            (r.teams ? '<span class="sd-teams">' + r.teams.map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</span>' : '') +
+            (r.teams ? '<span class="sd-teams">' + r.teams.map(function (x) { return '<span>' + esc(x.n) + (x.t ? '<em class="tt">' + esc(x.t) + '</em>' : '') + '</span>'; }).join('') + '</span>' : '') +
             '</span></div>';
         });
         html += '</div>';

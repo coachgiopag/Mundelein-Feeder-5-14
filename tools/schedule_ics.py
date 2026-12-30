@@ -124,7 +124,8 @@ def build():
         d1 = datetime.date.fromisoformat(tn.get("end") or tn["start"]) + datetime.timedelta(days=1)
         uid = hashlib.sha1(("tourney|%s|%s" % (tn["start"], tn["name"])).encode()).hexdigest()[:20] + "@mundyball.com"
         desc = " · ".join(x for x in (tn.get("games"), tn.get("times") or "Times TBD") if x) + "\n"
-        desc += "\n".join(team_name(c) for c in sorted(expand(tn["team"]), key=lambda c: (c[0], c[1], c[2:] != "R")))
+        tt = tn.get("teamTimes") or {}
+        desc += "\n".join(team_name(c) + ((" · " + tt[c]) if tt.get(c) else "") for c in sorted(expand(tn["team"]), key=lambda c: (c[0], c[1], c[2:] != "R")))
         desc += "".join("\n" + n for n in tn.get("notes") or [])
         if data.get("gameNote"):
             desc += "\n" + data["gameNote"].replace("for your game", "for your first game")
