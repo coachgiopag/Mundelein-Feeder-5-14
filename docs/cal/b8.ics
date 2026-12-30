@@ -290,6 +290,24 @@ TRANSP:TRANSPARENT
 URL:https://www.mundyball.com/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:7750ba469a8c1996207f@mundyball.com
+DTSTAMP:20270110T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Jr. Mustangs Tournament: Palatine Boys Basketball Invitational (B 
+ Teams) (3 games per team)
+STATUS:CONFIRMED
+LOCATION:Palatine High School\, 1111 Rohlwing Rd\, Palatine\, IL 60074
+DESCRIPTION:3 games per team · Times TBD\n5th Grade Boys Black\n6th Grade
+  Boys Black\n7th Grade Boys Black\n8th Grade Boys\nSpectator admission: a
+ dults $7\; kids and seniors $3\nConcessions available all day\nWinners br
+ acket with awards for 1st place\nPlease arrive 30 minutes early to warm u
+ p and get ready for your first game.\nTimes may change: https://www.mundy
+ ball.com/schedule
+TRANSP:TRANSPARENT
+URL:https://www.mundyball.com/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:90ee98f53d7ae061b8e0@mundyball.com
 DTSTAMP:20270117T120000Z
 DTSTART;VALUE=DATE:20270117
