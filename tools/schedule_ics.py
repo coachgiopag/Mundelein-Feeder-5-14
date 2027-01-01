@@ -180,6 +180,38 @@ def build():
             "DESCRIPTION:" + esc(desc),
             "URL:https://www.mundyball.com/schedule", "END:VEVENT"]))
 
+    # Change tracking, so subscribed calendars (Google, Apple, Outlook) see an edited event as changed:
+    # each event keeps a SEQUENCE that goes up, and a new LAST-MODIFIED/DTSTAMP, whenever its content changes.
+    state_path = os.path.join(HERE, "ics_state.json")
+    try:
+        with open(state_path, encoding="utf-8") as f:
+            state = json.load(f)
+    except (OSError, ValueError):
+        state = {}
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    new_state = {}
+    for k, (tset, lines) in enumerate(events):
+        uid = next(l[4:] for l in lines if l.startswith("UID:"))
+        body = [l for l in lines if not l.startswith("DTSTAMP")]
+        h = hashlib.sha1("\n".join(body).encode()).hexdigest()[:16]
+        prev = state.get(uid)
+        if prev and prev.get("h") == h:
+            rec = prev
+        elif prev:
+            rec = {"h": h, "seq": prev.get("seq", 0) + 1, "mod": now}
+        else:
+            rec = {"h": h, "seq": 0, "mod": now}
+        new_state[uid] = rec
+        out_lines = []
+        for l in body:
+            out_lines.append(l)
+            if l.startswith("UID:"):
+                out_lines += ["DTSTAMP:" + rec["mod"], "LAST-MODIFIED:" + rec["mod"], "SEQUENCE:%d" % rec["seq"]]
+        events[k] = (tset, out_lines)
+    if new_state != state:
+        with open(state_path, "w", encoding="utf-8") as f:
+            json.dump(new_state, f, indent=0, sort_keys=True)
+
     outdir = os.path.join(DOCS, "cal")
     os.makedirs(outdir, exist_ok=True)
     for old in os.listdir(outdir):  # drop feeds for teams that no longer exist
